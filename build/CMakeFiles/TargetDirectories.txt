@@ -1,0 +1,12 @@
+/home/fedora/hft_20250917/build/CMakeFiles/hft_server.dir
+/home/fedora/hft_20250917/build/CMakeFiles/hft_client.dir
+/home/fedora/hft_20250917/build/CMakeFiles/run_server.dir
+/home/fedora/hft_20250917/build/CMakeFiles/run_client.dir
+/home/fedora/hft_20250917/build/CMakeFiles/perf_test.dir
+/home/fedora/hft_20250917/build/CMakeFiles/test.dir
+/home/fedora/hft_20250917/build/CMakeFiles/edit_cache.dir
+/home/fedora/hft_20250917/build/CMakeFiles/rebuild_cache.dir
+/home/fedora/hft_20250917/build/CMakeFiles/list_install_components.dir
+/home/fedora/hft_20250917/build/CMakeFiles/install.dir
+/home/fedora/hft_20250917/build/CMakeFiles/install/local.dir
+/home/fedora/hft_20250917/build/CMakeFiles/install/strip.dir

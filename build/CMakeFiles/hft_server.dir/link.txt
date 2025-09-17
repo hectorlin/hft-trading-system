@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -march=native -mtune=native -Wall -Wextra -Wpedantic -funroll-loops -ffast-math -fno-exceptions -fno-rtti -Wl,--dependency-file=CMakeFiles/hft_server.dir/link.d CMakeFiles/hft_server.dir/hft_server.cpp.o -o hft_server
